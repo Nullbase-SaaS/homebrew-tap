@@ -9,7 +9,7 @@ cask "pocket-cvi" do
 
   livecheck do
     url "https://downloads.nullbase.eu/pocketcvi/appcast.xml"
-    strategy :sparkle
+    strategy :sparkle, &:short_version
   end
 
   auto_updates true
